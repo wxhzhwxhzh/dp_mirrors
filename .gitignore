@@ -1,0 +1,10 @@
+node_modules
+.vitepress/dist
+/dp/
+.DS_Store
+dist
+dist-ssr
+cache
+.cache
+.temp
+*.local
