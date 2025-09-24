@@ -83,6 +83,20 @@ const sidebar_config =[
           { text: '2️⃣录像', link: '/dp/browser_control/screen.md' },
         ]
       },
+      {
+        text: '⏱️等待',
+        items: [
+          { text: '1️⃣自动等待', link: '/dp/browser_control/waiting.md' },
+        ]
+      },
+    ]
+
+
+ //region  导航栏
+    const nav_config = [
+      { text: 'Home', link: '/' },
+      { text: '文档', link: '/dp/browser_control/intro.md' },
+      { text: 'MCP', link: 'https://github.com/wxhzhwxhzh/DrissionPageMCP' }
     ]
 
 
@@ -96,13 +110,9 @@ export default defineConfig({
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
 
-        // 设置搜索框的样式
+    // 设置搜索框的样式
     search: search_config,
-    nav: [
-      { text: 'Home', link: '/' },
-      { text: '文档', link: '/dp/browser_control/intro.md' }
-    ],
-
+    nav: nav_config,
     sidebar: sidebar_config,
     
     socialLinks: [
