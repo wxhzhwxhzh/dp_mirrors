@@ -25,6 +25,14 @@ const search_config = {
 //region  侧边栏设置
 const sidebar_config =[
       {
+        text: '📺️准备',
+        items: [
+          { text: '1️⃣概念', link: '/dp/prepare/intro.md' },
+          { text: '2️⃣安装', link: '/dp/prepare/install.md' },
+          
+        ]
+      },
+      {
         text: '📺️浏览器',
         items: [
           { text: '1️⃣连接', link: '/dp/browser_control/connect_browser.md' },

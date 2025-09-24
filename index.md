@@ -9,7 +9,7 @@ hero:
   actions:
     - theme: brand
       text: 文档
-      link: /dp/browser_control/intro.md
+      link: /dp/prepare/intro.md
     - theme: alt
       text: 视频
       link: https://space.bilibili.com/20526000/lists/4870840?type=season
@@ -24,7 +24,7 @@ hero:
 features:
   - title: 文档
     details: DrissionPage 镜像文档
-    link: /dp/browser_control/intro.md
+    link: /dp/prepare/intro.md
   - title: 官方教学视频
     details: B站教学视频
     link: https://space.bilibili.com/20526000/lists/4870840?type=season
